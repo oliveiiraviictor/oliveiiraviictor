@@ -25,7 +25,7 @@ Acredito que a tecnologia é uma ferramenta poderosa para transformar ideias em 
 ---
 
 ### 📫 Como me encontrar:
-<a href="https://linkedin.com/in/oliveiiraviictor" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Logo-Linkedin" /> <a/>
+<a href="https://www.linkedin.com/in/victor-oliveiira" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Logo-Linkedin" /> <a/>
 <a href=# target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Logo-Instagram" /><a/>
 
 ---
