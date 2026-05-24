@@ -9,7 +9,7 @@ Acredito que a tecnologia é uma ferramenta poderosa para transformar ideias em 
 ---
 
 ### 🛠️ No que estou focado agora:
-- 💻 Especialização profunda em **ReactJS** (Hooks, Context API, Performance).
+- 💻 Especialização em **ReactJS** (Hooks, Context API, Performance).
 - 🌐 Construção de APIs robustas com **Node.js** e Express.
 - 🏗️ Migração e refatoração de projetos para tecnologias modernas.
 - 🧪 Praticando meu aprendizado e colocando em pratica na criação de projetos pessoais.
